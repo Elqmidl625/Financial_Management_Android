@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist Swiss FinTech monogram inside 66x66dp safe zone (21..87) -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M36,56 C36,53.79 37.79,52 40,52 L44,52 C46.21,52 48,53.79 48,56 L48,68 C48,70.21 46.21,72 44,72 L40,72 C37.79,72 36,70.21 36,68 Z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M50,45 C50,42.79 51.79,41 54,41 L58,41 C60.21,41 62,42.79 62,45 L62,68 C62,70.21 60.21,72 58,72 L54,72 C51.79,72 50,70.21 50,68 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,35 C64,32.79 65.79,31 68,31 L72,31 C74.21,31 76,32.79 76,35 L76,68 C76,70.21 74.21,72 72,72 L68,72 C65.79,72 64,70.21 64,68 Z" />
+</vector>

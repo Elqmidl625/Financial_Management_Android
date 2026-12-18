@@ -1,0 +1,184 @@
+<resources>
+    <string name="app_name">Financial Management</string>
+
+    <!-- Navigation -->
+    <string name="nav_input">Input</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_more">More</string>
+    <string name="cd_back">Navigate back</string>
+
+    <!-- Common -->
+    <string name="expense">Expense</string>
+    <string name="income">Income</string>
+    <string name="total">Total</string>
+    <string name="sum">Sum</string>
+    <string name="net_balance">Net Balance</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="undo">Undo</string>
+    <string name="ok">OK</string>
+    <string name="retry">Retry</string>
+    <string name="refresh">Refresh</string>
+    <string name="today">Today</string>
+    <string name="edit">Edit</string>
+
+    <!-- Input Screen -->
+    <string name="input_title_new">New Transaction</string>
+    <string name="input_title_edit">Edit Transaction</string>
+    <string name="input_subtitle">Record your daily cash flow</string>
+    <string name="input_amount_label">Amount</string>
+    <string name="input_amount_placeholder">0</string>
+    <string name="input_date_label">Date</string>
+    <string name="input_note_label">Note</string>
+    <string name="input_note_placeholder">Add an optional note…</string>
+    <string name="input_categories_header">CATEGORIES</string>
+    <string name="input_add_expense">Add Expense</string>
+    <string name="input_add_income">Add Income</string>
+    <string name="input_update_transaction">Update Transaction</string>
+    <string name="input_validation_title">Lack of information!</string>
+    <string name="input_validation_expense_msg">Please enter an amount and select an expense category.</string>
+    <string name="input_validation_income_msg">Please enter an amount and select an income category.</string>
+    <string name="input_saved_snackbar">Transaction saved</string>
+    <string name="input_updated_snackbar">Transaction updated</string>
+
+    <!-- Calendar Screen -->
+    <string name="calendar_title">Calendar</string>
+    <string name="calendar_prev_month">Previous month</string>
+    <string name="calendar_next_month">Next month</string>
+    <string name="calendar_add_for_date">Add for %1$s</string>
+    <string name="calendar_double_tap_hint">Tap a day to jump · Double-tap to add</string>
+    <string name="calendar_empty_title">No transactions this month</string>
+    <string name="calendar_empty_subtitle">Add your first expense or income to start tracking.</string>
+    <string name="calendar_deleted_snackbar">Deleted %1$s</string>
+    <string name="calendar_transactions_count">%1$d transactions</string>
+    <string name="calendar_converted_from">Orig: %1$s</string>
+
+    <!-- Weekdays -->
+    <string name="weekday_mon">Mon</string>
+    <string name="weekday_tue">Tue</string>
+    <string name="weekday_wed">Wed</string>
+    <string name="weekday_thu">Thu</string>
+    <string name="weekday_fri">Fri</string>
+    <string name="weekday_sat">Sat</string>
+    <string name="weekday_sun">Sun</string>
+
+    <!-- Report Screen -->
+    <string name="report_title">Report</string>
+    <string name="report_each_month">Monthly</string>
+    <string name="report_each_year">Yearly</string>
+    <string name="report_prev_year">Previous year</string>
+    <string name="report_next_year">Next year</string>
+    <string name="report_breakdown_header">CATEGORY BREAKDOWN</string>
+    <string name="report_no_data_title">No data for this period</string>
+    <string name="report_no_data_subtitle">Transactions recorded in this period will appear here.</string>
+    <string name="report_categories_count">%1$d categories</string>
+
+    <!-- Category Bar Chart Screen -->
+    <string name="chart_expense_analysis">Expense Analysis</string>
+    <string name="chart_income_analysis">Income Analysis</string>
+    <string name="chart_stat_total">Total</string>
+    <string name="chart_stat_average">Average</string>
+    <string name="chart_stat_peak">Peak</string>
+    <string name="chart_monthly_trend">%1$d Monthly Trend</string>
+    <string name="chart_yearly_trend">Yearly Trend</string>
+    <string name="chart_details_header">PERIOD BREAKDOWN</string>
+    <string name="chart_no_activity">No recorded activity for this category yet.</string>
+
+    <!-- More / Settings Screen -->
+    <string name="more_title">More</string>
+    <string name="more_subtitle">Personalize categories, currency &amp; display</string>
+    <string name="more_settings_header">PREFERENCES</string>
+    <string name="more_appearance_header">APPEARANCE</string>
+    <string name="more_custom_categories">Custom Categories</string>
+    <string name="more_custom_categories_sub">Create, edit or organize your own categories</string>
+    <string name="more_custom_count">%1$d custom</string>
+    <string name="more_currency">Currency &amp; Exchange Rates</string>
+    <string name="more_currency_sub">Display currency with live conversion rates</string>
+    <string name="more_theme_system">System</string>
+    <string name="more_theme_light">Light</string>
+    <string name="more_theme_dark">Dark</string>
+    <string name="more_total_entries">Total Entries</string>
+    <string name="more_active_currency">Active Currency</string>
+
+    <!-- Custom Categories Manager -->
+    <string name="custom_cat_title">Custom Categories</string>
+    <string name="custom_cat_add">Add Category</string>
+    <string name="custom_cat_edit">Edit Category</string>
+    <string name="custom_cat_name_label">Category Name</string>
+    <string name="custom_cat_name_placeholder">e.g. Investments, Pets…</string>
+    <string name="custom_cat_icon_label">Select Icon</string>
+    <string name="custom_cat_color_label">Select Color</string>
+    <string name="custom_cat_preview_label">PREVIEW</string>
+    <string name="custom_cat_empty_title">No custom categories yet</string>
+    <string name="custom_cat_empty_subtitle">Tap + to create a personalized category with your favorite icon and color.</string>
+    <string name="custom_cat_delete_title">Delete Category?</string>
+    <string name="custom_cat_delete_message">Deleting \"%1$s\" will also permanently remove all %2$s transactions in this category.</string>
+    <string name="custom_cat_duplicate_error">A category with this name already exists.</string>
+
+    <!-- Currency Selection -->
+    <string name="currency_title">Currency</string>
+    <string name="currency_rates_live">Live rates updated %1$s</string>
+    <string name="currency_rates_offline">Using offline reference rates</string>
+    <string name="currency_rates_syncing">Syncing latest exchange rates…</string>
+    <string name="currency_rates_error">Could not reach exchange rate server. Using cached rates.</string>
+    <string name="currency_rate_format">1 USD = %1$s %2$s</string>
+    <string name="currency_selected">Selected</string>
+
+    <!-- Budgets -->
+    <string name="more_budgets">Monthly Budgets</string>
+    <string name="more_budgets_sub">Set category spending limits &amp; alerts</string>
+    <string name="budgets_title">Monthly Budgets</string>
+    <string name="budgets_add">Add Budget</string>
+    <string name="budgets_edit">Edit Budget</string>
+    <string name="budgets_total_budgeted">Total Budgeted</string>
+    <string name="budgets_spent">Spent</string>
+    <string name="budgets_remaining">Remaining</string>
+    <string name="budgets_safe_per_day">Safe to spend: %1$s / day</string>
+    <string name="budgets_status_on_track">On track</string>
+    <string name="budgets_status_near">Near limit</string>
+    <string name="budgets_status_over">Over by %1$s</string>
+    <string name="budgets_limit_label">Monthly Limit (%1$s)</string>
+    <string name="budgets_select_category">Category</string>
+    <string name="budgets_empty_title">No monthly budgets yet</string>
+    <string name="budgets_empty_subtitle">Set limits for Food, Shopping or Travel to keep monthly spending on track.</string>
+    <string name="input_budget_near_warning">Heads up: %1$s will reach %2$d%% of your %3$s monthly budget.</string>
+    <string name="input_budget_over_warning">Over budget: %1$s exceeds your monthly limit by %2$s.</string>
+
+    <!-- Insights, Cashflow Trend & Export -->
+    <string name="report_insights_title">Financial Insights</string>
+    <string name="report_savings_rate">Savings Rate</string>
+    <string name="report_cashflow_title">6-Month Cashflow</string>
+    <string name="report_spending_down">Spending down %1$d%% vs %2$s</string>
+    <string name="report_spending_up">Spending up %1$d%% vs %2$s</string>
+    <string name="report_spending_even">Spending steady vs %1$s</string>
+    <string name="report_top_category_insight">Highest spend: %1$s (%2$d%%)</string>
+    <string name="report_share_summary">Share summary</string>
+    <string name="report_export_csv">Export CSV</string>
+    <string name="report_export_chooser">Export Financial Report</string>
+    <string name="report_share_chooser">Share Financial Summary</string>
+    <string name="report_no_export_data">No transactions in this period to export.</string>
+
+    <!-- Recurring Transactions & Daily Reminder (WorkManager) -->
+    <string name="more_recurring">Recurring &amp; Reminders</string>
+    <string name="more_recurring_sub">Auto monthly bills &amp; daily notifications</string>
+    <string name="recurring_title">Recurring &amp; Reminders</string>
+    <string name="recurring_reminder_title">Daily Spending Reminder</string>
+    <string name="recurring_reminder_sub">WorkManager daily notification at %1$02d:00</string>
+    <string name="recurring_test_notification">Test</string>
+    <string name="recurring_rules_header">MONTHLY RECURRING RULES</string>
+    <string name="recurring_add">Add Recurring Rule</string>
+    <string name="recurring_edit">Edit Recurring Rule</string>
+    <string name="recurring_day_of_month">Day %1$d of every month</string>
+    <string name="recurring_run_due">Process Due Now</string>
+    <string name="recurring_processed_snackbar">Recorded %1$d due recurring transactions</string>
+    <string name="recurring_none_due_snackbar">All recurring rules are up to date for this month</string>
+    <string name="recurring_empty_title">No recurring rules yet</string>
+    <string name="recurring_empty_subtitle">Automate fixed bills like Rent, Salary or Subscriptions every month.</string>
+    <string name="recurring_day_label">Day of Month (1–28)</string>
+    <string name="notification_channel_name">Daily Spending Reminders</string>
+    <string name="notification_channel_desc">Reminds you to log your daily expenses and income</string>
+    <string name="notification_reminder_title">Time to log today\'s finances</string>
+    <string name="notification_reminder_body">Take 10 seconds to record today\'s expenses and stay on top of your budget.</string>
+</resources>
